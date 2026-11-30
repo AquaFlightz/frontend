@@ -1,0 +1,11 @@
+{
+  "name": "aquaflightz-frontend",
+  "displayName": "AquaFlightz Frontend (SAP Fiori Elements V4)",
+  "version": "1.0.0",
+  "description": "Custom subagents (fiori-frontend, qa-verifier), verification skill, and guardrails for SAP Fiori Elements V4 / UI5 TypeScript development.",
+  "suggestedPrompts": [
+    "Run full frontend verification including mockserver probe",
+    "Add a custom column or filter field to ZC_TBL_SUPPL_TEXTList",
+    "Check UI5 linter and manifest validation on frontend"
+  ]
+}
